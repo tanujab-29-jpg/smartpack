@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartPack - Algorithm Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>🎒 SmartPack</h2>
+        <p>Algorithm Explorer</p>
+    </header>
+
+    <section class="hero">
+        <h1>Smart Shopping & Packing Optimizer</h1>
+
+        <p>
+            Discover the best way to select items within your budget
+            using four different algorithms.
+        </p>
+
+        <a href="#optimizer" class="start-btn">
+            Start Exploring
+        </a>
+    </section>
+
+    <section class="problem">
+        <h2>What is the Problem?</h2>
+
+        <p>
+            Imagine you have a limited budget and many items to purchase.
+            You cannot buy everything. Your goal is to select items
+            that provide the maximum total value without exceeding
+            your available budget.
+        </p>
+
+        <h3>Why Does It Matter?</h3>
+
+        <p>
+            This problem is useful in shopping, resource allocation,
+            cargo loading and budget planning.
+        </p>
+
+        <h3>What Will We Compute?</h3>
+
+        <p>
+            We will calculate the best combination of items using
+            four different algorithmic approaches.
+        </p>
+    </section>
+
+    <section id="optimizer" class="optimizer">
+
+        <h2>Enter Your Shopping Details</h2>
+
+        <div class="budget-box">
+            <label for="budget">Your Budget (₹)</label>
+            <input type="number" id="budget"
+                   placeholder="Enter your budget">
+        </div>
+
+        <div id="items-container">
+
+            <div class="item-row">
+                <input type="text" placeholder="Item Name"
+                       class="item-name">
+
+                <input type="number" placeholder="Cost"
+                       class="item-cost">
+
+                <input type="number" placeholder="Value"
+                       class="item-value">
+            </div>
+
+        </div>
+
+        <button type="button" id="add-item">
+            + Add Another Item
+        </button>
+
+        <button type="button" id="solve-btn">
+            Solve Problem
+        </button>
+
+        <p id="error-message"></p>
+
+    </section>
+
+    <section class="algorithms">
+        <h2>Four Algorithmic Approaches</h2>
+
+        <div class="algorithm-buttons">
+            <button>Brute Force</button>
+            <button>Greedy</button>
+            <button>Dynamic Programming</button>
+            <button>Backtracking</button>
+        </div>
+
+        <div id="result">
+            <h3>Algorithm Results Will Appear Here</h3>
+            <p>Enter your items and budget to get started.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>SmartPack | Algorithm Explorer Project</p>
+        <p>Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
