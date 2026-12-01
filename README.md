@@ -33,7 +33,8 @@ It demonstrates the **0/1 Knapsack Problem** using four different algorithms.
 
 ## Live Demo
 https://tanujab-29-jpg.github.io/smartpack/
-
+## Vercel Deployment
+https://smartpack-tan.vercel.app
 ## GitHub Repository
 https://github.com/tanujab-29-jpg/smartpack
 
